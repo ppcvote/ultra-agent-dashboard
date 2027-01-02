@@ -112,4 +112,4 @@ Not bundled in this repo, loaded at build or run time under their own licenses: 
 
 - [ultralab.tw/agent](https://ultralab.tw/agent) — Colony View in production, as an illustration of our agent roster
 - [Ultra Lab](https://ultralab.tw) — AI product company
-- [Discord](https://discord.gg/ewS4rWXvWk) — Solo Lab developer community
+- [Discord](https://discord.gg/VRH8Jk7KzU) — Solo Lab developer community
